@@ -267,7 +267,7 @@ function applyEnglishData(sqData) {
     {
       dateEn: '11/25 (Wed)', stageEn: 'Team Final', itemEn: 'Grade 6 Class Relay Final',
       callTimeEn: '08:00–08:10', raceTimeEn: '08:10–08:20', statusEn: 'Completed',
-      ruleEn: '8 girls (Legs 1–8) & 8 boys (Legs 9–16), 1 full lap each; Leg 2 breaks for Lane 1. Top 3 earn pennants.'
+      ruleEn: '8 girls (Legs 1–8) & 8 boys (Legs 9–16), 1 full lap each; Leg 2 breaks for Lane 1. Top 3: 🥇6D (7:09.30), 🥈6B (7:10.85), 🥉6C (7:15.04).'
     },
     {
       dateEn: '12/12 (Sat)', stageEn: 'Main Day', itemEn: 'Lower Grades 50m & G3–5 Class Relay Finals',
@@ -555,12 +555,12 @@ function applyEnglishData(sqData) {
       periodsEn: '11/25 G6 Done | Today 10:50 Pre, 11:20–11:40 G3–5, 12:00 Heritage',
       periodsShortEn: '11/25 | 10:50–12:00',
       leadEn: 'Team Power × Physical Power | 16-leg class relay tactical battles & 12:00 Da-Chuang Heritage Relay uniting all generations',
-      summaryEn: 'Relay Arena draws the loudest cheers of the day! Each class fields 8 girls (Legs 1–8) and 8 boys (Legs 9–16): G3–4 run a half-lap (break at Leg 3), while G5–6 run a full lap (break at Leg 2). G6 finished on 11/25, leading into today’s 10:50 Preschool Relay, 11:20–11:40 G3–5 Finals, and 12:00 Heritage Relay!',
+      summaryEn: 'Relay Arena draws the loudest cheers of the day! Each class fields 8 girls (Legs 1–8) and 8 boys (Legs 9–16): G3–4 run a half-lap (break at Leg 3), while G5–6 run a full lap (break at Leg 2). G6 finished on 11/25 (🥇 6D 7:09.30, 🥈 6B 7:10.85, 🥉 6C 7:15.04), leading into today’s 10:50 Preschool Relay, 11:20–11:40 G3–5 Finals, and 12:00 Heritage Relay!',
       keywordsEn: ['Team Power', 'Physical Power', 'Class Relay', 'Heritage Relay', 'Lane Break', 'Pass on Right', 'Pennant'],
       assessEn: 'Complete any Team Power relay quest here to earn your [Team Power Stamp].',
       skillsEn: ['Baton Exchange Sync', 'Breakline Tactics', 'Cross-Gen Heritage'],
       unitsEn: [
-        { semEn: '11/25', weeksEn: 'Pre-Day Final', nameEn: 'Grade 6 Class Relay Final (Completed)' },
+        { semEn: '11/25', weeksEn: 'Pre-Day Final', nameEn: 'Grade 6 Class Relay Final (🥇 6D 7:09.30 | 🥈 6B 7:10.85 | 🥉 6C 7:15.04)' },
         { semEn: '10:50', weeksEn: 'Event 24', nameEn: 'Preschool Parent-Child Grand Relay' },
         { semEn: '11:20-11:40', weeksEn: 'Events 27–29', nameEn: 'Grade 3, Grade 4 & Grade 5 Class Relay Finals' },
         { semEn: '12:00', weeksEn: 'Event 30', nameEn: 'Da-Chuang Heritage Relay (Alumni, Faculty, Parents & Students)' }
@@ -595,7 +595,7 @@ function applyEnglishData(sqData) {
           nameEn: 'Relay Breakline Curve Zone',
           descEn: 'Crucial tactical curve! G3–4 break for Lane 1 after Leg 3; G5–6 break after Leg 2. Always overtake ahead runners from their right (outer lane).',
           factsEn: ['Girls Legs 1–8 · Boys Legs 9–16', 'Middle Grades Half-Lap (Break Leg 3)', 'Upper Grades Full Lap (Break Leg 2)'],
-          whenEn: '11/25 G6 Completed | Today 11:20–11:50 G3–5 Class Relay Finals',
+          whenEn: '11/25 G6 Completed (🥇 6D 7:09.30) | Today 11:20–11:50 G3–5 Class Relay Finals',
           ch: {
             powerEn: 'Team Power',
             titleEn: '[Breakline Curve Quest] Relay Overtaking Tactics',
@@ -615,7 +615,7 @@ function applyEnglishData(sqData) {
         s04i3: {
           nameEn: 'Alumni & Family Cheering Stands',
           descEn: 'Top 3 classes in each G3–6 relay earn honor pennants while classmates and parents pack the stands waving banners and cheering loudly.',
-          factsEn: ['Top 3 Classes Win Pennants', '10:50 Preschool Family Relay', '11:20–11:40 G3–5 Finals'],
+          factsEn: ['Top 3 Win Pennants (G6: 6D, 6B, 6C)', '10:50 Preschool Family Relay', '11:20–11:40 G3–5 Finals'],
           whenEn: '10:50 Preschool Relay | 11:20–12:20 Non-Stop Stand Cheering',
           ch: {
             powerEn: 'Team Power',
@@ -1181,6 +1181,10 @@ function applyEnglishData(sqData) {
   }
 
   const NEWS_EN = {
+    n14: {
+      titleEn: '[Grade 6 Class Relay Final] 🥇 6D (7:09.30) edges 6B (7:10.85) for Gold; 6C (7:15.04) takes Bronze!',
+      summaryEn: 'In the Nov 25 Grade 6 Timed Class Relay Final, Lane 3 Class 6D (Yellow) clocked 7:09.30 to edge Lane 6 Class 6B (Green, 7:10.85) by 1.55s, while Lane 2 Class 6C (Blue, 7:15.04) won bronze. Lane 5 Class 6E (Orange) finished 4th (7:31.97), and Lane 4 Class 6A (Purple) ran 7:30.90 raw (+5s for out-of-zone handoff Leg 4->5 = 7:35.90, 5th).'
+    },
     n01: {
       titleEn: '[All 16 Sprint Finals Completed] 48 Gold, Silver & Bronze Medalists Shine on the Purple Track!',
       summaryEn: 'All 16 Grade 3–6 individual sprints (60m/100m/200m) are officially complete! Congrats to all 96 finalists and our top 6 medal and certificate honorees!'
@@ -1274,9 +1278,9 @@ function applyEnglishData(sqData) {
         h.awardEn = fmtAwardLine(h.award);
         h.orgEn = fmtAwardLine(h.org);
       } else if (h.id === 'h_relay_g6') {
-        h.titleEn = '[Completed] Grade 6 Class Relay Final (Girls Legs 1–8, Boys Legs 9–16, 1 lap each)';
-        h.awardEn = 'Top 3 Classes awarded Honor Pennants';
-        h.orgEn = '11/25 (Wed) 08:10–08:20 Completed (Leg 2 break into Lane 1)';
+        h.titleEn = '[Finalists] Grade 6 Timed Class Relay Final: 🥇 6D (7:09.30) Gold!';
+        h.awardEn = '🥇 Gold: 6D Yellow (7:09.30 | L3) | 🥈 Silver: 6B Green (7:10.85 | L6) | 🥉 Bronze: 6C Blue (7:15.04 | L2)';
+        h.orgEn = '4th: 6E Orange (7:31.97 | L5) | 5th: 6A Purple (7:35.90 | L4, raw 7:30.90 +5s out-of-zone pass 4->5)';
       } else if (h.id === 'h_relay_g345') {
         h.titleEn = 'Grades 3, 4 & 5 Class Relay Finals (11:20 G3 | 11:30 G4 | 11:40 G5)';
         h.awardEn = 'Top 3 Classes per grade awarded Honor Pennants';
