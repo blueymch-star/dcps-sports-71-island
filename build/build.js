@@ -112,6 +112,7 @@ rep(
 
 // ---- 4. 更新標題、Meta 與預設導覽順序 ----
 rep('<title>大庄．窯海島</title>', '<title>奔馳榮耀島・校慶運動大冒險｜大庄國小 71 週年校慶「七一大庄、五力飛揚」</title>');
+rep('<meta name="claude:viewport-fit-sides" content="cover">', '<meta name="claude:viewport-fit-sides" content="cover">\n<script>\n  window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };\n</script>\n<script defer src="/_vercel/insights/script.js"></script>');
 rep(
   '<meta name="description" content="新竹市香山區大庄國小的特色課程與年度活動，做成 14 座可以逛的 3D 小島：柴窯陶藝、射箭、樂樂棒球、食魚教育與永續智慧教室。">',
   '<meta name="description" content="新竹市香山區大庄國民小學「七一大庄、五力飛揚」71 週年校慶運動會 3D 動態島：踏上六道立體紫色橡膠跑道，領取五力集章護照，探索 32 項程序表與賽前個人賽英雄榜，引燃全景 3D 勝利煙火！">'
