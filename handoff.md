@@ -1,6 +1,6 @@
 # 奔馳榮耀島・校慶運動大冒險（3D 動態島）交接文件 (handoff.md)
 
-- **更新時間**：2026-11-21
+- **更新時間**：2026-12-05
 - **專案目錄**：`c:\Users\User\Documents\2026 AGY\sports-quest-island`
 - **正式線上網址**：https://dcps-sports-71-island.vercel.app
 - **GitHub 儲存庫**：https://github.com/blueymch-star/dcps-sports-71-island (branch: `main`)
@@ -9,7 +9,24 @@
 
 ---
 
-## 📌 最新更新（2026-11-20 ～ 2026-11-21 完成里程碑）
+## 📌 最新更新（2026-11-25 ～ 2026-12-05 完成里程碑）
+
+1. **11/25 六年級大隊接力計時決賽成績全站同步**（`a0c34f3`）：
+   - 依 `六年級.pdf` 更新 `s04` 薪傳接力競技場、`preEvents`、完賽英雄榜（`h_relay_g6`）、新增賽程快訊（`n14`）及英文版（`?lang=en`）：🥇六丁 7:09.30（3道）、🥈六乙 7:10.85（6道）、🥉六丙 7:15.04（2道）、第4名六戊 7:31.97（5道）、第5名六甲 7:35.90（4道，原始 7:30.90・4傳5超出接力區+5s）。
+2. **啟用並驗證 Vercel Web Analytics 網站流量分析**（`1d64443`）：
+   - 於 `build/build.js` `<head>` 注入純靜態 HTML 官方追蹤碼（`window.va` + `/_vercel/insights/script.js`）並重新打包 `index.html`。
+   - 已全域安裝 Vercel CLI `68.6.0`；實測線上 `/_vercel/insights/script.js` 回傳 `200 OK`，且 Vercel API `count_pageviews` 已成功收錄流量（`visitors: 5, pageviews: 5`）。
+
+### ⚠️ 本階段踩坑與經驗紀錄
+- **原始 PDF 檔案不進 Git**：專案根目錄的 6 份 `*趣味競賽-71.pdf` 與 `六年級.pdf` 作為本機參考資料保留為 untracked，提交時務必指定檔案路徑，切勿使用 `git add .`。
+- **Vercel CLI 本機登入狀態**：若需從本機終端機執行 `vercel` 指令，須先執行 `vercel login` 覆寫無效/非 ASCII 舊憑證；專案流量亦可直接於 Vercel Dashboard 或透過 Vercel MCP 查詢。
+
+### 🔜 建議下一步
+- 12/12（六）校慶運動會當天可隨時透過 Vercel Analytics 觀察家長與學生上島人次，並於賽後彙整幼兒／三至五年級大隊接力與現場照片更新快訊與英雄榜。
+
+---
+
+## 📌 歷史更新（2026-11-20 ～ 2026-11-21 完成里程碑）
 
 1. **擴增第 7 座島嶼 `s07` 智謀趣味競技島 ＆ 22 座獨立 3D 地標模型**（`314f18b`、`5f89022`）：
    - 將原 `s05` 拆分為 **05 趣味萌芽樂園**（幼兒園・低年級・親子）與 **07 智謀趣味競技島**（三至六年級），並為 `s07i1`～`s07i3` 新增 3 座專屬 3D 模型（`pair_relay`、`leap_hoop`、`referee_timer`），達成全站 **7 島 22 地標模型 100% 獨立不重複**。
