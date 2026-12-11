@@ -5311,18 +5311,19 @@ function initSportsQuest(ctx) {
         '<text x="270" y="95" text-anchor="middle" font-size="12" font-weight="800" fill="#0f172a">↔ ' + escHtml(dist) + '</text>' +
       '</svg>';
     }
+    const isLineTurn = fr.layoutType === 'roundtrip_line';
     const lblWait = isEn ? 'Crouch' : '蹲下等待';
     const lblReady = isEn ? 'Ready Line' : '預備線';
     const lblZone = isEn ? 'Exchange' : '交接區';
-    const lblStart = isEn ? 'Start/Finish' : '起點線';
-    const lblTurn = isEn ? 'Turn Cone' : '折返交通錐';
+    const lblStart = isEn ? 'Start/Finish' : '起終點線';
+    const lblTurn = isLineTurn ? (isEn ? 'Turning Line' : '折返線') : (isEn ? 'Turn Cone' : '折返交通錐');
     return '<svg viewBox="0 0 540 120" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="' + escHtml(dist) + '">' +
       '<rect x="4" y="4" width="532" height="112" rx="10" fill="#ffffff" stroke="#bae6fd" stroke-width="1.5"/>' +
       '<rect x="86" y="18" width="60" height="82" fill="#e0f2fe" opacity="0.7"/>' +
       '<line x1="86" y1="16" x2="86" y2="102" stroke="#64748b" stroke-width="2" stroke-dasharray="4 3"/>' +
       '<line x1="146" y1="16" x2="146" y2="102" stroke="#0284c7" stroke-width="2.5"/>' +
-      '<line x1="468" y1="16" x2="468" y2="102" stroke="#ef4444" stroke-width="2" stroke-dasharray="4 3"/>' +
-      '<polygon points="468,42 456,74 480,74" fill="#f97316" stroke="#c2410c" stroke-width="1.5"/>' +
+      '<line x1="468" y1="16" x2="468" y2="102" stroke="#ef4444" stroke-width="' + (isLineTurn ? '2.5' : '2') + '"' + (isLineTurn ? '' : ' stroke-dasharray="4 3"') + '/>' +
+      (isLineTurn ? '' : '<polygon points="468,42 456,74 480,74" fill="#f97316" stroke="#c2410c" stroke-width="1.5"/>') +
       '<text x="44" y="64" text-anchor="middle" font-size="11" font-weight="700" fill="#475569">' + escHtml(lblWait) + '</text>' +
       '<text x="86" y="13" text-anchor="middle" font-size="10" font-weight="700" fill="#475569">' + escHtml(lblReady) + '</text>' +
       '<text x="116" y="64" text-anchor="middle" font-size="10.5" font-weight="800" fill="#0369a1">' + escHtml(lblZone) + '</text>' +

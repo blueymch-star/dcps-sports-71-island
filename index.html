@@ -5502,44 +5502,46 @@ const DATA = {
       "time": "10:00",
       "title": "大庄躍進",
       "islandId": "s07",
-      "participants": "每班 22 人",
-      "timingRule": "鳴槍後開始計時，採計第 20 位小朋友完成時間；最後一位須穿號碼衣，通過起終點線為計時依據。",
-      "distance": "5 公尺折返",
-      "layoutType": "roundtrip",
+      "participants": "每班 22 人（2 人一組 A、B，共 11 組）",
+      "timingRule": "鳴槍後開始計時，採計第 10 組完成時間；第 10 組須穿號碼衣，以該組跳躍者 A 通過起終點線作為停錶計時依據。",
+      "distance": "5 公尺折返（起點線↔折返線）",
+      "layoutType": "roundtrip_line",
       "equipment": [
         "巧拼 ×2 ×5",
-        "交通錐 ×5",
         "號碼衣 ×5",
         "碼表 ×5"
       ],
       "rules": [
-        "起點與折返點相距 5 公尺；起點線後方設有「預備線」，兩線之間為交接區。",
-        "利用兩塊巧拼保持平衡前進，前進過程中雙腳必須踩在巧拼上，不可落地。",
-        "第一位繞過折返點交通錐折返後，將巧拼傳給下一位；未輪到學生須在「預備線」後方蹲下等待。"
+        "起點與折返線相距 5 公尺，出發前人與巧拼須位於起終點線後方；起點線後方設有「預備線」，兩線之間為交接區。",
+        "採兩人合作過河方式進行：去程由 A 學生負責移動巧拼、B 學生雙腳跳入巧拼內前進。",
+        "B 學生踩巧拼完全越過折返線後，兩人互換角色，改由 B 學生移動巧拼、A 學生雙腳跳入巧拼內返回起終點線。",
+        "回到起終點線後方（交接區內）方可將巧拼交給下一組；未輪到及已完成之組別，須在「預備線」後方蹲下等待。"
       ],
       "penalties": [
-        "人若中途掉落在巧拼外，須在原地放好巧拼、雙腳重新回到巧拼上才可前進；未回到即前進者每次加罰 5 秒。",
-        "越過起點線提前交接，每次違規加罰 5 秒。"
+        "未達折返線即提前換手折返，每次違規加計 5 秒。",
+        "前進過程中跳躍者雙腳須踩在巧拼上不可落地；若中途掉落巧拼外，須原地停止待巧拼放好且雙腳重新站回巧拼上才可前進，否則加計 5 秒。",
+        "越過起終點線提前交接，每次違規加計 5 秒。"
       ],
       "gradeLabelEn": "Grade 5",
       "titleEn": "Da-Chuang Leap Forward",
-      "participantsEn": "22 per class",
-      "timingRuleEn": "Timer starts on the gun and records the 20th runner; the final runner wears a bib and stops the clock crossing the start/finish line.",
-      "distanceEn": "5m Out-and-Back",
+      "participantsEn": "22 per class (11 pairs A & B)",
+      "timingRuleEn": "Timer starts on the gun and records the 10th pair; the 10th pair wears a bib and stops the clock when jumper A crosses the start/finish line.",
+      "distanceEn": "5m Out-and-Back (Start ↔ Turning Line)",
       "equipmentEn": [
         "Foam Mats ×2 × 5",
-        "Traffic Cone ×5",
         "Bib ×5",
         "Stopwatch ×5"
       ],
       "rulesEn": [
-        "5m between Start Line and turning cone; Ready Line behind Start Line forms the Exchange Zone.",
-        "Use 2 foam mats to advance in balance—both feet must stay on the mats without touching the ground.",
-        "Round the turning cone and pass the mats to the next runner; waiting runners crouch behind the Ready Line."
+        "5m between Start/Finish Line and Turning Line; runners and mats start behind the Start Line, with a Ready Line & Exchange Zone behind it.",
+        "Pair river-crossing format: on the way out, Student A moves the mats while Student B hops inside them with both feet.",
+        "Once Student B steps on a mat completely past the Turning Line, the pair swaps roles—B moves the mats and A hops back to the Start/Finish Line.",
+        "Handoff occurs behind the Start/Finish Line (inside the Exchange Zone); waiting and finished pairs crouch behind the Ready Line."
       ],
       "penaltiesEn": [
-        "If stepping off the mats, stop on the spot, place mats, and step back onto them before advancing (+5s per violation).",
-        "Early handoff past the Start Line adds +5s per violation."
+        "Swapping roles before completely crossing the Turning Line adds +5s per violation.",
+        "Jumper’s feet must stay on the mats; if stepping off, stop on the spot, reset the mat, and step back on before advancing (+5s per violation).",
+        "Early handoff past the Start/Finish Line adds +5s per violation."
       ]
     },
     {
@@ -7346,11 +7348,11 @@ const DATA = {
         {
           "sem": "10:00",
           "weeks": "項目 19",
-          "name": "五年級《大庄躍進》（每班 22 人／採計第 20 位｜5m 折返踩巧拼不落地）",
+          "name": "五年級《大庄躍進》（每班 22 人／2 人一組共 11 組・採計第 10 組｜5m 兩人過河換手折返）",
           "periods": 10,
           "semEn": "10:00",
           "weeksEn": "Event 19",
-          "nameEn": "G5 \"Da-Chuang Leap Forward\" (22/class · 20th timed | 5m foam mats)"
+          "nameEn": "G5 \"Da-Chuang Leap Forward\" (22/class · 11 pairs, 10th timed | 5m pair mat-crossing)"
         },
         {
           "sem": "10:10",
@@ -7433,11 +7435,11 @@ const DATA = {
           "id": "s07i2",
           "model": "leap_hoop",
           "name": "五六技巧躍進道",
-          "desc": "五年級《大庄躍進》（5 公尺折返，雙腳踩兩塊巧拼平衡前進不落地）與六年級《呼拉圈小鐵人》（A↔B 邊相距 10 公尺雙向接力，手拿呼拉圈繞圈跳繩過全身）挑戰區！",
+          "desc": "五年級《大庄躍進》（5 公尺折返線，2 人一組 A/B 合作過河，去程 A 移巧拼 B 跳、越過折返線後互換角色返程）與六年級《呼拉圈小鐵人》（A↔B 邊相距 10 公尺雙向接力，手拿呼拉圈繞圈跳繩過全身）挑戰區！",
           "facts": [
-            "五年級：22 人（採第 20 位）｜5m 折返｜巧拼×2×5",
+            "五年級：22 人/11 組（採第 10 組）｜5m 折返線｜巧拼×2×5",
             "六年級：26 人（採第 24 棒）｜10m 雙向 A↔B｜呼拉圈×5",
-            "第 20 位 / 第 24 棒穿號碼衣通過起終點線停錶"
+            "五第 10 組跳躍者 A／六第 24 棒穿號碼衣通過起終點線停錶"
           ],
           "when": "10:00–10:20｜項目 19–20：五、六年級高年級趣味競賽",
           "phase": 2,
@@ -7472,11 +7474,11 @@ const DATA = {
             "explainEn": "Exact! Runners must jump through the hoop like a jump rope; if tripped or stuck, they must adjust on the spot rather than running with it!"
           },
           "nameEn": "G5–6 Agility & Leap Track",
-          "descEn": "Hosts Grade 5 \"Da-Chuang Leap Forward\" (5m out-and-back on 2 foam mats without touching ground) and Grade 6 \"Hula-Hoop Ironman\" (10m A↔B two-way hoop jump-rope).",
+          "descEn": "Hosts Grade 5 \"Da-Chuang Leap Forward\" (5m out-and-back pair mat-crossing: A moves mats & B hops out, then swap past turning line) and Grade 6 \"Hula-Hoop Ironman\" (10m A↔B two-way hoop jump-rope).",
           "factsEn": [
-            "G5: 22/class (20th timed) | 5m | 2 Foam Mats × 5",
+            "G5: 22/class · 11 pairs (10th timed) | 5m | 2 Foam Mats × 5",
             "G6: 26/class (24th timed) | 10m A↔B | 5 Hula Hoops",
-            "Final runner wears bib across finish line"
+            "G5 10th-pair jumper A / G6 24th runner wears bib across finish line"
           ],
           "whenEn": "10:00–10:20 | Events 19–20: G5 & G6 Fun Races"
         },
@@ -24159,18 +24161,19 @@ function initSportsQuest(ctx) {
         '<text x="270" y="95" text-anchor="middle" font-size="12" font-weight="800" fill="#0f172a">↔ ' + escHtml(dist) + '</text>' +
       '</svg>';
     }
+    const isLineTurn = fr.layoutType === 'roundtrip_line';
     const lblWait = isEn ? 'Crouch' : '蹲下等待';
     const lblReady = isEn ? 'Ready Line' : '預備線';
     const lblZone = isEn ? 'Exchange' : '交接區';
-    const lblStart = isEn ? 'Start/Finish' : '起點線';
-    const lblTurn = isEn ? 'Turn Cone' : '折返交通錐';
+    const lblStart = isEn ? 'Start/Finish' : '起終點線';
+    const lblTurn = isLineTurn ? (isEn ? 'Turning Line' : '折返線') : (isEn ? 'Turn Cone' : '折返交通錐');
     return '<svg viewBox="0 0 540 120" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="' + escHtml(dist) + '">' +
       '<rect x="4" y="4" width="532" height="112" rx="10" fill="#ffffff" stroke="#bae6fd" stroke-width="1.5"/>' +
       '<rect x="86" y="18" width="60" height="82" fill="#e0f2fe" opacity="0.7"/>' +
       '<line x1="86" y1="16" x2="86" y2="102" stroke="#64748b" stroke-width="2" stroke-dasharray="4 3"/>' +
       '<line x1="146" y1="16" x2="146" y2="102" stroke="#0284c7" stroke-width="2.5"/>' +
-      '<line x1="468" y1="16" x2="468" y2="102" stroke="#ef4444" stroke-width="2" stroke-dasharray="4 3"/>' +
-      '<polygon points="468,42 456,74 480,74" fill="#f97316" stroke="#c2410c" stroke-width="1.5"/>' +
+      '<line x1="468" y1="16" x2="468" y2="102" stroke="#ef4444" stroke-width="' + (isLineTurn ? '2.5' : '2') + '"' + (isLineTurn ? '' : ' stroke-dasharray="4 3"') + '/>' +
+      (isLineTurn ? '' : '<polygon points="468,42 456,74 480,74" fill="#f97316" stroke="#c2410c" stroke-width="1.5"/>') +
       '<text x="44" y="64" text-anchor="middle" font-size="11" font-weight="700" fill="#475569">' + escHtml(lblWait) + '</text>' +
       '<text x="86" y="13" text-anchor="middle" font-size="10" font-weight="700" fill="#475569">' + escHtml(lblReady) + '</text>' +
       '<text x="116" y="64" text-anchor="middle" font-size="10.5" font-weight="800" fill="#0369a1">' + escHtml(lblZone) + '</text>' +

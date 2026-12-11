@@ -810,7 +810,7 @@ function applyEnglishData(sqData) {
       unitsEn: [
         { semEn: '09:40', weeksEn: 'Event 17', nameEn: 'G3 "Towel-Ball Relay" (24/class · 12 pairs | 10m volleyball carry)' },
         { semEn: '09:50', weeksEn: 'Event 18', nameEn: 'G4 "Three-Can Link" (23/class · 12 pairs | 10m linked cans)' },
-        { semEn: '10:00', weeksEn: 'Event 19', nameEn: 'G5 "Da-Chuang Leap Forward" (22/class · 20th timed | 5m foam mats)' },
+        { semEn: '10:00', weeksEn: 'Event 19', nameEn: 'G5 "Da-Chuang Leap Forward" (22/class · 11 pairs, 10th timed | 5m pair mat-crossing)' },
         { semEn: '10:10', weeksEn: 'Event 20', nameEn: 'G6 "Hula-Hoop Ironman" (26/class · 24th timed | 10m A↔B hoop jump)' }
       ],
       itemsEn: {
@@ -837,8 +837,8 @@ function applyEnglishData(sqData) {
         },
         s07i2: {
           nameEn: 'G5–6 Agility & Leap Track',
-          descEn: 'Hosts Grade 5 "Da-Chuang Leap Forward" (5m out-and-back on 2 foam mats without touching ground) and Grade 6 "Hula-Hoop Ironman" (10m A↔B two-way hoop jump-rope).',
-          factsEn: ['G5: 22/class (20th timed) | 5m | 2 Foam Mats × 5', 'G6: 26/class (24th timed) | 10m A↔B | 5 Hula Hoops', 'Final runner wears bib across finish line'],
+          descEn: 'Hosts Grade 5 "Da-Chuang Leap Forward" (5m out-and-back pair mat-crossing: A moves mats & B hops out, then swap past turning line) and Grade 6 "Hula-Hoop Ironman" (10m A↔B two-way hoop jump-rope).',
+          factsEn: ['G5: 22/class · 11 pairs (10th timed) | 5m | 2 Foam Mats × 5', 'G6: 26/class (24th timed) | 10m A↔B | 5 Hula Hoops', 'G5 10th-pair jumper A / G6 24th runner wears bib across finish line'],
           whenEn: '10:00–10:20 | Events 19–20: G5 & G6 Fun Races',
           ch: {
             powerEn: 'Knowledge Power',
@@ -953,18 +953,20 @@ function applyEnglishData(sqData) {
     '5': {
       gradeLabelEn: 'Grade 5',
       titleEn: 'Da-Chuang Leap Forward',
-      participantsEn: '22 per class',
-      timingRuleEn: 'Timer starts on the gun and records the 20th runner; the final runner wears a bib and stops the clock crossing the start/finish line.',
-      distanceEn: '5m Out-and-Back',
-      equipmentEn: ['Foam Mats ×2 × 5', 'Traffic Cone ×5', 'Bib ×5', 'Stopwatch ×5'],
+      participantsEn: '22 per class (11 pairs A & B)',
+      timingRuleEn: 'Timer starts on the gun and records the 10th pair; the 10th pair wears a bib and stops the clock when jumper A crosses the start/finish line.',
+      distanceEn: '5m Out-and-Back (Start ↔ Turning Line)',
+      equipmentEn: ['Foam Mats ×2 × 5', 'Bib ×5', 'Stopwatch ×5'],
       rulesEn: [
-        '5m between Start Line and turning cone; Ready Line behind Start Line forms the Exchange Zone.',
-        'Use 2 foam mats to advance in balance—both feet must stay on the mats without touching the ground.',
-        'Round the turning cone and pass the mats to the next runner; waiting runners crouch behind the Ready Line.'
+        '5m between Start/Finish Line and Turning Line; runners and mats start behind the Start Line, with a Ready Line & Exchange Zone behind it.',
+        'Pair river-crossing format: on the way out, Student A moves the mats while Student B hops inside them with both feet.',
+        'Once Student B steps on a mat completely past the Turning Line, the pair swaps roles—B moves the mats and A hops back to the Start/Finish Line.',
+        'Handoff occurs behind the Start/Finish Line (inside the Exchange Zone); waiting and finished pairs crouch behind the Ready Line.'
       ],
       penaltiesEn: [
-        'If stepping off the mats, stop on the spot, place mats, and step back onto them before advancing (+5s per violation).',
-        'Early handoff past the Start Line adds +5s per violation.'
+        'Swapping roles before completely crossing the Turning Line adds +5s per violation.',
+        'Jumper’s feet must stay on the mats; if stepping off, stop on the spot, reset the mat, and step back on before advancing (+5s per violation).',
+        'Early handoff past the Start/Finish Line adds +5s per violation.'
       ]
     },
     '6': {
